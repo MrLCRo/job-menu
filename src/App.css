@@ -1,0 +1,220 @@
+body {
+  background-color: #121212;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  margin: 0;
+  padding: 2px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.job-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  margin: 0;
+  max-width: 1700px;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.job-header h1 {
+  font-family: "Renegade Pursuit";
+  font-size: 40px;
+}
+
+.job-header p {
+  font-family: "MADE TOMMY";
+  font-size: 30px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-icon {
+  background-color: #00ffc8;
+  color: black;
+  border-radius: 10px;
+  padding: 0.7rem;
+}
+
+.job-header h1 {
+  margin: 0;
+}
+
+.job-header p {
+  margin: 0;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.switch-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.beginner,
+.advanced {
+  background-color: transparent;
+  color: #aaa;
+  border: 2px solid #333;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: 150px;
+}
+
+.beginner:hover,
+.advanced:hover {
+  border-color: #00ffc8;
+  color: #00ffc8;
+}
+
+.beginner.active,
+.advanced.active {
+  background-color: #00ffc8;
+  color: black;
+  border-color: #00ffc8;
+}
+
+.job-card button {
+  background-color: #00ffc8;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.job-card button:hover {
+  background-color: #00e6b4;
+}
+
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+  max-width: 1700px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.job-card {
+  width: 100%;
+  max-width: 400px;
+  min-width: 350px;
+  height: 250px;
+  border: 2px solid #00ffc8;
+  border-radius: 10px;
+  background-color: #1c1c1c;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.2s;
+}
+
+.job-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px #00ffc8;
+}
+
+.job-title {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.job-card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+.job-card p {
+  margin: 0.5rem 10px;
+  width: calc(100% - 20px);
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1rem 10px;
+  width: calc(100% - 20px);
+}
+
+.info-row span {
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  flex: 1;
+  text-align: center;
+}
+
+.hours {
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(33, 214, 246, 0.9) 0%,
+    rgba(33, 214, 246, 0.6) 100%
+  );
+  color: black;
+}
+
+.payment {
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(33, 246, 186, 0.9) 0%,
+    rgba(33, 246, 186, 0.6) 100%
+  );
+  color: black;
+}
+.select-job {
+  margin-top: 1rem;
+  background-color: #00ffc8;
+  color: black;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.select-job:hover {
+  background-color: #00e6b4;
+}
+
+@font-face {
+  font-family: "Renegade Pursuit";
+  src: url("src/assets/fonts/Renegade Pursuit.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "MADE TOMMY";
+  src: url("src/assets/fonts/MADE TOMMY.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
